@@ -18,7 +18,7 @@ summary: |
 skills: "Python · PyTorch · SQL · LLM applications (evaluation, agents, prompting) · embeddings and vector search · recommender systems · MLOps (CI, shadow tests, monitoring) · causal inference and experimentation · simulation and optimization"
 experience:
   - company: RAE
-    website:
+    website: https://rae.nix.ai
     location: Remote
     role: Founder
     dates: 2026-
@@ -26,7 +26,7 @@ experience:
       Privacy-first desktop app that runs local LLMs over years of text messages, automating labeling of relational events (needs, conflict, repair) against a research-based spec. Built a custom training and fine-tuning pipeline for local LLMs on a 150k-message corpus.
     milestones:
   - company: Lome
-    website:
+    website: https://lome.nix.ai
     location: Remote
     role: Founder
     dates: 2026-
