@@ -17,6 +17,14 @@ summary: |
   ML engineer and AI architect who ships production recommender, LLM and embedding systems, and builds the teams that run them. Most recently at Stitch Fix as Data Science Architect and Director: hands-on architect for the production recommender, LLM-based product attribution, a shared product-embedding layer and inventory optimization, while leading the algorithms teams for merchandising, inventory, logistics and the product catalog. These systems drive $38M/yr and $50M+/yr in incremental revenue. Trained in computational cognitive science (MS, PhD ABD) and electrical engineering (MEng).
 skills: "Python · PyTorch · SQL · LLM applications (evaluation, agents, prompting) · embeddings and vector search · recommender systems · MLOps (CI, shadow tests, monitoring) · causal inference and experimentation · simulation and optimization"
 experience:
+  - company: RAE
+    website:
+    location: Remote
+    role: Founder
+    dates: 2026-
+    description: |
+      Privacy-first desktop app that runs local LLMs over years of text messages, automating labeling of relational events (needs, conflict, repair) against a research-based spec. Built a custom training and fine-tuning pipeline for local LLMs on a 150k-message corpus.
+    milestones:
   - company: Lome
     website:
     location: Remote
